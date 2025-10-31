@@ -1,0 +1,23 @@
+[project]
+name = "find-empty-folder"
+version = "0.1.0"
+description = "A simple CLI tool to find empty folders."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "typer[all]",
+    "rich",
+    "typing-extensions",
+    "pydantic",
+]
+
+[project.scripts]
+find-empty-folder = "find_empty_folder.cli:app"
+
+[project.optional-dependencies]
+test = [
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+pythonpath = "."
