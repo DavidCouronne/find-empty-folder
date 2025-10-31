@@ -31,7 +31,7 @@ Une fois `uv` installé, vous pouvez installer `find-empty-folder` directement d
 
 ```bash
 # Naviguez à la racine du projet
-cd /home/david/Documents/find-empty-folder
+cd path/to/find-empty-folder
 
 # Installez l'outil
 uv tool install .
